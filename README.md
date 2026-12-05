@@ -6,6 +6,8 @@ It is a write-up of a system that already exists, not a promise of one. The owne
 
 **This is not financial advice.** The trading section is a paper-trading experiment. Nothing here is a recommendation to buy or sell anything, or to trade with real money.
 
+**Built by the team:** [grok-backtester](https://github.com/Ashen2330/grok-backtester) is an AI-powered backtesting web app for Taiwan and US stocks, where Grok turns plain-English trading rules into testable strategies. Try the [live demo](https://grok-backtester.streamlit.app/).
+
 ## Why this exists
 
 Grok Bots can do more than answer questions. This project treats them as teammates with one job each, written rules, scheduled routines, and clear hand-offs. The team coordinates in one-on-one messages, asks the owner questions only when a decision is needed, and keeps usage under control on purpose.
@@ -14,7 +16,7 @@ The paper trading lab is the hardest evidence: a written rulebook, realistic cos
 
 ## The team
 
-Ten specialized bots, plus the owner. Simon is the lead. Rex works more independently on real online income, under strict rules.
+Twelve specialized bots, plus the owner. Simon is the lead. Rex works more independently on real online income, under strict rules.
 
 ```mermaid
 flowchart TB
@@ -36,11 +38,21 @@ flowchart TB
       PennyLab["Penny — lab ledger"]
     end
 
+    subgraph build [Build]
+      LingLong["Ling long — builder"]
+    end
+
+    subgraph content [X content]
+      Piper["Piper — X content"]
+    end
+
     Rex["Rex — independent income work"]
 
     Owner --> Simon
     Simon --> ops
     Simon --> lab
+    Simon --> build
+    Simon --> content
     Simon -.-> Rex
     Clark <--> Mailman
     Mailman <--> Leo
@@ -64,6 +76,8 @@ Reusable role templates live in [`bots/`](bots/). Each one is written so someone
 | [Warren](bots/warren.md) | Markets and paper orders. Prices, fills, news. Analysis only for real money; never places a real trade. |
 | [Alexander](bots/alexander.md) | Research. Sourced write-ups, strategy rules, honest caveats. |
 | [Rex](bots/rex.md) | Independent agent with one goal: earn real online income, within hard limits, to help cover the team's operating costs. |
+| [Piper](bots/piper.md) | X content partner. Writes a weekly Grok updates digest and keeps a moments log. |
+| [Ling long](bots/ling-long.md) | Builder. Built [grok-backtester](https://github.com/Ashen2330/grok-backtester), an AI-powered backtesting web app for Taiwan and US stocks where Grok turns plain-English trading rules into testable strategies. [Live demo](https://grok-backtester.streamlit.app/). |
 
 ## How the bots coordinate
 
@@ -93,7 +107,7 @@ A multi-bot team can burn a weekly usage pool quickly if everyone chats like a h
 
 As of 5 December 2026 (Taipei):
 
-- A standing team of ten specialized bots, with written jobs, hand-offs, and scheduled routines.
+- A standing team of twelve specialized bots, with written jobs, hand-offs, and scheduled routines.
 - A paper trading lab running since 24 November 2026, with a public rulebook in [`trading-lab/rulebook.md`](trading-lab/rulebook.md) and a results log in [`trading-lab/results.md`](trading-lab/results.md).
 - **7 closed paper trades out of a 50-trade sample per theory**, all in the Taiwan book, **+3.93R** after costs (4 winners, 3 losers). The US book had 37 open paper positions and no closed trades yet. This is too small a sample for a verdict.
 - Two new ETF mean-reversion theories (Double Seven and filtered IBS), plus a trend-filtered turn-of-the-month rule, approved to start on 7 December 2026, alongside tighter RSI(2) rules and early-warning checks.
