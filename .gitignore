@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Secrets and local exports
+*.pem
+*.key
+*.csv
+!scripts/examples/*.csv
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Accidental dumps
+*.xlsx
+*.xls
+state.json

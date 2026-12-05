@@ -1,0 +1,9 @@
+# Lab closed paper trades as of 2026-12-05 05:50 Taipei. Official R column only. Not financial advice.
+trade_id,theory,market,status,r
+1,TW-legacy,TW,Closed-stop,-0.66
+2,TW-legacy,TW,Closed-target,1.90
+3,TW-legacy,TW,Closed-stop,-0.63
+4,TW-legacy,TW,Closed-target,1.41
+5,TW-legacy,TW,Closed-target,0.92
+6,TW-B breakout,TW,Closed-stop,-0.81
+7,TW-A pullback,TW,Closed-target,1.80
